@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "user_id": "1749529697892314",
+      "csv_file": "C:\\Users\\laban\\Downloads\\sqllab_untitled_query_2_20260603T073349.csv",
+      "note": "Already processed - will be skipped automatically"
+    },
+    {
+      "user_id": "ADD_USER_ID_2_HERE",
+      "csv_file": "C:\\Users\\laban\\Downloads\\your_file_2.csv",
+      "note": "Replace user_id and csv_file path"
+    },
+    {
+      "user_id": "ADD_USER_ID_3_HERE",
+      "csv_file": "C:\\Users\\laban\\Downloads\\your_file_3.csv",
+      "note": "Replace user_id and csv_file path"
+    },
+    {
+      "user_id": "ADD_USER_ID_4_HERE",
+      "csv_file": "C:\\Users\\laban\\Downloads\\your_file_4.csv",
+      "note": "Replace user_id and csv_file path"
+    }
+  ]
+}

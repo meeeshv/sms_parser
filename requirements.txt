@@ -1,0 +1,15 @@
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.19.5
+
+# Machine Learning
+scikit-learn>=1.0.0
+xgboost>=2.0.0
+
+# Excel Support
+openpyxl>=3.0.0
+
+# Additional Dependencies (if not already included)
+scipy>=1.6.0
+joblib>=1.2.0
+threadpoolctl>=3.1.0

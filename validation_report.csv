@@ -1,0 +1,4 @@
+account_number,sender,bank_name,in_mapping,messages_kept,messages_removed,avg_confidence,status
+XXXX0174,SBIBNK,State Bank of India,True,4,0,1.0,FOUND
+XXXX0446,PNBSMS,Punjab National Bank,True,2,0,1.0,FOUND
+XXXX6193,SBIUPI,State Bank of India,True,6,0,1.0,FOUND

@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Data files (user-specific, large)
+input_csv/
+outputs/
+
+# Output files
+*.log
+
+# Models - uncomment below to exclude model files from git (they can be large)
+# models/
+
+# Training history
+training_history.pkl
+
+# Large report files
+universal_model_report.txt
+
+# Excel files (keep CSV specs)
+*.xlsx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
