@@ -17,6 +17,9 @@ __MACOSX/
 # Data files (user-specific, large)
 input_csv/
 outputs/
+sqllab_*.csv
+**/sqllab_*.csv
+test_output.txt
 
 # Output files
 *.log
